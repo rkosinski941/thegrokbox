@@ -1205,3 +1205,27 @@ summary {
     opacity: 0.04;
   }
 }
+
+.works {
+  display: grid;
+  gap: 1.75rem;
+  margin: 0 0 1.6rem;
+}
+
+.works h2 {
+  margin: 0 0 0.55rem;
+}
+
+.shot-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 14rem;
+  color: var(--muted);
+  background: var(--glass);
+  border: 1px solid var(--stroke);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
