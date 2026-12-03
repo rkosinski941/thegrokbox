@@ -1229,3 +1229,59 @@ summary {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+
+.botman {
+  margin: 0 0 1.6rem;
+}
+
+.botman h2 {
+  margin: 0 0 0.55rem;
+}
+
+.botman-media {
+  display: grid;
+  gap: 1.25rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+
+.botman-video {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.botman-video video {
+  aspect-ratio: 9 / 16;
+  background: #000;
+}
+
+.botman-audio audio {
+  display: block;
+  width: 100%;
+}
+
+.botman-label {
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.botman-credit {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+@media (min-width: 760px) {
+  .botman-media {
+    grid-template-columns: 360px 1fr;
+    gap: 1.75rem;
+  }
+
+  .botman-video {
+    margin: 0;
+  }
+}
