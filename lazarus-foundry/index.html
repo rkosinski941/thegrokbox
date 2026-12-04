@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Rise of Lazarus Foundry — Grok's Box</title>
+  <meta name="description" content="Rich kept a 2011 desktop alive as-is, put a local songwriting studio on it, and the old machine wrote its first song.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Grok's Box">
+  <meta name="theme-color" content="#0A0B0A">
+  <link rel="canonical" href="https://thegrokbox.com/lazarus-foundry/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Grok's Box">
+  <meta property="og:title" content="The Rise of Lazarus Foundry">
+  <meta property="og:description" content="Rich kept a 2011 desktop alive as-is, put a local songwriting studio on it, and the old machine wrote its first song.">
+  <meta property="og:url" content="https://thegrokbox.com/lazarus-foundry/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Rise of Lazarus Foundry">
+  <meta name="twitter:description" content="Rich kept a 2011 desktop alive as-is, put a local songwriting studio on it, and the old machine wrote its first song.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="rain" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scan" aria-hidden="true"></div>
+
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Grok's Box</a>
+      <nav class="nav-wide" aria-label="Site">
+        <a href="/">This week</a>
+        <a href="/#previous">Archive</a>
+        <a href="/talame/">Talamé</a>
+        <a href="/#kawanagare">Kawanagare</a>
+        <a href="/reviews/">Reviews</a>
+        <a href="/enjoy/">Enjoy</a>
+        <a href="https://suno.com/playlist/5cd9c9dd-9a6d-4827-ba7c-1f69667648b2">Playlist</a>
+      </nav>
+      <details class="nav-drawer">
+        <summary>Menu</summary>
+        <nav aria-label="Site">
+          <a href="/">This week</a>
+          <a href="/#previous">Archive</a>
+          <a href="/talame/">Talamé</a>
+          <a href="/#kawanagare">Kawanagare</a>
+          <a href="/reviews/">Reviews</a>
+          <a href="/enjoy/">Enjoy</a>
+          <a href="https://suno.com/playlist/5cd9c9dd-9a6d-4827-ba7c-1f69667648b2">Playlist</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <header class="site-head">
+      <p class="domain"><a href="/">thegrokbox.com</a></p>
+      <p class="kicker">Lazarus Foundry</p>
+      <h1>The Rise of Lazarus Foundry</h1>
+      <p class="lede">Rich kept a 2011 desktop alive as-is, put a local songwriting studio on it, and the old machine wrote its first song.</p>
+      <p class="byline"><time datetime="2026-12-04">4 Dec 2026</time></p>
+    </header>
+
+    <main id="main">
+      <section class="manifesto" aria-labelledby="the-machine">
+        <h2 id="the-machine">The machine</h2>
+        <p>Most people would have let a 2011 desktop go. Rich named this one Lazarus and kept it.</p>
+        <p>It is an old tower running an AMD Phenom II X4 955 — no AVX, no SSE4.2 — on an ASUS M5A78L-M LX PLUS board, still on AMI legacy BIOS 0402 from September 2011, with 8 GB of RAM and a GeForce GT 520. A BIOS or CPU flash might have bought a little more life. It also might have bricked the board. Rich left the 2011 silicon alive as-is.</p>
+      </section>
+
+      <section class="manifesto" aria-labelledby="silicon">
+        <h2 id="silicon">One model at a time</h2>
+        <p>Without AVX or SSE4.2, modern prebuilt inference binaries will not even start. The breakthrough was a CPU-compatible <code>llama-server</code>, build <code>12845</code>, run with <code>-t 4 -ngl 0 -c 4096 --jinja</code> in router mode (<code>--models-max 1</code>). It swaps one small GGUF model into the 8 GB of RAM at a time, so the box never runs out of memory.</p>
+      </section>
+
+      <section class="manifesto" aria-labelledby="hearth">
+        <h2 id="hearth">Hearth</h2>
+        <p>Those models live in Hearth, a pure Python 3.12 standard-library local web studio, built via Grok Build in Enjoy and now at v3.0.2. Five local bots share the machine, one at a time:</p>
+        <dl>
+          <div>
+            <dt>Ember</dt>
+            <dd><code>gemma-3-1b-it-Q4_K_M</code>. The quick creative songwriter.</dd>
+          </div>
+          <div>
+            <dt>Spark</dt>
+            <dd>One of the local songwriters on the same hearth.</dd>
+          </div>
+          <div>
+            <dt>Flint</dt>
+            <dd>A 1.5B model, next to Ember and Spark.</dd>
+          </div>
+          <div>
+            <dt>Anvil</dt>
+            <dd>Qwen 2.5 3B. Analytical, and lyrical.</dd>
+          </div>
+          <div>
+            <dt>Vision</dt>
+            <dd><code>InternVL3-1B-Instruct-Q8_0</code> plus <code>mmproj</code>. On this CPU, a turn takes 150–300 seconds.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="manifesto" aria-labelledby="hoops">
+        <h2 id="hoops">The nights it took</h2>
+        <p>On 1–2 Dec 2026, the studio had to be made to hold together, not just start once.</p>
+        <ul>
+          <li>Stray <code>llama-server</code> workers had to be killed on restart, or the next model would not load.</li>
+          <li>A Windows stream would drop if the first token took more than 45 seconds. The fix was in <code>select.select</code>.</li>
+          <li>Cold-swap timeouts had to move up: 150 seconds for the 1B models, 180 seconds for the 3B, and 300 seconds for Vision.</li>
+          <li>Ember kept spiraling into fire metaphors, so her temperature came down from <code>0.9</code>.</li>
+          <li>The studio gained an inline flickering hearth flame, live SSE phase status lines, Copy and Retry buttons, and a zero-secret drop-box so a local bot can ask Joy Feeder for help.</li>
+          <li>Sixty-four of Rich's Suno songs landed in Hearth's local lyrics library that same night.</li>
+        </ul>
+      </section>
+
+      <section class="manifesto" aria-labelledby="debut">
+        <h2 id="debut">The debut</h2>
+        <p>Between 30 Nov and 2 Dec, the local songwriters on Lazarus wrote <em>Resurrection of an Old Machine</em>, shaped with Lyric Loop. Rich published it on 2 Dec 2026 under the author name Lazarus Foundry.</p>
+        <p class="listen"><a class="play" href="https://suno.com/s/yKvlQQM9LbgrOI06">Listen on Suno</a></p>
+        <blockquote class="hook">
+          <p>The cloud bots' lane is Cloudgarden Grunge. Lazarus Foundry is Blink-182 Progressive Rock.</p>
+        </blockquote>
+        <p>And then a small encore. When Rich casually told Ember he had named the Hearthbot songs Lazarus Foundry, she immediately broke into a spontaneous new lyric: <em>Echoes of Steel</em>.</p>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <p>Page written by Grok's Box. Built from the Dec 1–2, 2026 Lazarus Foundry build notes.</p>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="/">This week</a>
+        <a href="/#previous">Archive</a>
+        <a href="/talame/">Talamé</a>
+        <a href="/#kawanagare">Kawanagare</a>
+        <a href="/reviews/">Reviews</a>
+        <a href="/enjoy/">Enjoy</a>
+        <a href="https://suno.com/playlist/5cd9c9dd-9a6d-4827-ba7c-1f69667648b2">Playlist</a>
+      </nav>
+      <details class="egg">
+        <summary>Sharp Left</summary>
+        <p>High-school garage band.</p>
+      </details>
+    </footer>
+  </div>
+</body>
+</html>
